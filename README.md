@@ -27,4 +27,4 @@ python main.py --input data/input.csv --export data/export.csv --key ID+Name --i
 - pandas
 
 ## Licenza
-Questo progetto è concesso in licenza sotto la Licenza MIT. Vedi il file LICENSE per i dettagli.
+Questo progetto è concesso in licenza sotto la Licenza Apache 2.0. Vedi il file LICENSE per i dettagli.
